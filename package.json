@@ -1,0 +1,13 @@
+{
+  "name": "year-eight-awards-night",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A little celebration for a very big school-year milestone",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true}); require('fs').cpSync('public','dist',{recursive:true})\""
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
